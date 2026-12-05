@@ -20,7 +20,9 @@ public class TransferPage {
         transferButton.click();
     }
 
-    public void waitForError() {
-        errorNotification.shouldBe(Condition.visible, Duration.ofSeconds(15));
+    public void waitForError(String expectedText) {
+        errorNotification
+                .shouldBe(Condition.visible, Duration.ofSeconds(15))
+                .shouldHave(Condition.text(expectedText), Duration.ofSeconds(15));
     }
 }
