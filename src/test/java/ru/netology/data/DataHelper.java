@@ -28,17 +28,13 @@ public class DataHelper {
     @Value
     public static class CardInfo {
         String number;
-        String month;
-        String year;
-        String holder;
-        String cvc;
     }
 
     public static CardInfo getFirstCard() {
-        return new CardInfo("5559 0000 0000 0001", "12", "30", "IVAN IVANOV", "123");
+        return new CardInfo("5559 0000 0000 0001");
     }
 
     public static CardInfo getSecondCard() {
-        return new CardInfo("5559 0000 0000 0002", "12", "30", "IVAN IVANOV", "123");
+        return new CardInfo("5559 0000 0000 0002");
     }
 }
